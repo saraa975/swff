@@ -1,3 +1,4 @@
-com\mycompany\swff\Reservation.class
-com\mycompany\swff\Swff.class
-com\mycompany\swff\Schedule.class
+com\mycompany\softwareproject\Schedule.class
+com\mycompany\softwareproject\Softwareproject.class
+com\mycompany\softwareproject\Reservation.class
+com\mycompany\softwareproject\ReliabilityTest.class
